@@ -1,0 +1,290 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+:root {
+    --main-color: #CC2D2D;
+}
+
+* {
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+header {
+    position: fixed;
+    width: 100%;
+    background-color: var(--main-color);
+    display: flex;
+    justify-content: space-between;
+    z-index: 100;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+    align-items: center;
+    padding: 10px;
+}
+
+.logo {
+    color: white;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    flex-direction: row;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+}
+
+.hero-section {
+    background: 
+    linear-gradient(rgba(44, 24, 16, 0.7), rgba(44, 24, 16, 0.6)),
+    url(https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D-br/fotografias/pizza-com-bagas-MQUqbmszGGM);
+    background-size: cover;
+    background-position: center;
+    height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-section-content {
+    text-align: center;
+    color: white;
+}
+
+.hero-section-content h1 {
+    font-size: 60px;
+    font-weight: bold;
+}
+
+.hero-section-content p {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.btn-hero {
+    position: relative;
+}
+
+.badge {
+    position: absolute;
+    background-color: var(--main-color);
+    border-radius: 20px;
+    font-size: 40px;
+    top: -5px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+}
+
+.cardapio {
+    margin-top: 30px;
+}
+
+.cardapio h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.cardapio-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.card-content {
+    padding: 10px;
+}
+
+.cardapio-card {
+    display: flex;
+    flex-direction: column;
+    width: 260px;
+    box-shadow: 0px 10px 15px -3px rgba(0, 0, 0, 0.3);;
+    border-radius: 15px;
+    transition: all ease 0.8s;
+}
+
+.cardapio-card:hover {
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+.cardapio-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 15px 15px 0 0;
+    flex: 1;
+}
+
+.sobre {
+    display: flex;
+    margin-top: 200px;
+    gap: 50px;
+    justify-content: center;
+    flex-wrap: wrap;
+    background-color: #f2f2f2;
+    align-items: center;
+    margin-bottom: 100px;
+}
+
+.sobre img {
+    width: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+    max-height: 500px;
+    box-shadow: 0px 10px 15px -3px rgba(0, 0, 0, 0.3);;
+}
+
+.sobre-content {
+    max-width: 400px;
+}
+
+.sobre-content h2 {
+    font-weight: bolder;
+    font-size: 50px;
+}
+
+.sobre-content p {
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+.contato {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 20px;
+}
+
+.address-info {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.address-info-content {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+.address-info-content-time {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+.contact-info-content-mail {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+.contact-info-content-phone {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+.address-info, .contact-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.address-info h3, .contact-info h3 {
+    align-self: center;
+}
+
+.info-container {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    flex-wrap: wrap;
+}
+
+.contact-form fieldset {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contact-form input {
+    height: 40px;
+    padding: 10px;
+}
+
+.contact-form textarea {
+    padding: 10px;
+}
+
+.contact-form input:focus, .contact-form textarea:focus {
+    outline: none;
+}
+
+.form-btn {
+    color: white;
+    background-color: var(--main-color);
+    border-radius: 10px;
+    height: 55px;
+    border: none;
+}
+
+footer {
+    position: relative;
+    bottom: 0;
+    background-color: #CC2D2D;
+    width: 100%;
+    height: 60px;
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+footer p {
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+    fieldset {
+        width: 350px;
+    }
+
+    header {
+        flex-direction: column;
+    }
+
+    .cardapio-container {
+        flex-direction: column;
+    }
+
+    .sobre {
+        flex-direction: column;
+    }
+}
